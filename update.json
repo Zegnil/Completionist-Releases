@@ -1,5 +1,5 @@
 {
-  "version": "0.5.2.0",
-  "sha256": "f56a9e659550669c5fb690c8c4a6c4ebe747fe27335c5be024b1eeac542f057b",
-  "notes": "Dark rounded scrollbars; improved Steam covers; completion sorting; expanded achievement guides."
+  "version": "0.5.3.0",
+  "sha256": "041bdb5edfc46283639a91de6fdb030b830f0be9aab7df15b51299037cd38ff9",
+  "notes": "Player statistics, achievement history, daily goals, favorites, near-completion games and automatic local backups."
 }
