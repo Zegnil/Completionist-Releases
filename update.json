@@ -1,5 +1,5 @@
 {
-  "version": "0.5.0.0",
-  "sha256": "4eace89082e72578611565d62c48c00be84cdc1b49a6488dab805cd2697b4b86",
-  "notes": "Binary-only distribution."
+  "version": "0.5.1.0",
+  "sha256": "3ccbf84516ce6c56e9ec43ff5cbda52369e8384a808b8f7439c667439f7fac75",
+  "notes": "Test of binary-only automatic updates."
 }

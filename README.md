@@ -4,9 +4,9 @@ Free Windows game achievement tracker by **Zegnil**.
 
 ## Download
 
-[Download Completionist 0.5.0 (Windows EXE)](https://raw.githubusercontent.com/Zegnil/Completionist-Releases/main/updates/0.5.0.0/Completionist.exe)
+[Download Completionist 0.5.1 (Windows EXE)](https://raw.githubusercontent.com/Zegnil/Completionist-Releases/main/updates/0.5.1.0/Completionist.exe)
 
-Close the previous version before replacing its executable. Existing game data and settings are kept locally. Version 0.5.0 and newer receive compiled updates from this repository.
+Version 0.5.0 and newer receive compiled updates from this repository. Version 0.5.1 tests the binary-only automatic update system. For manual installation, close the previous version before replacing its executable. Existing game data and settings are kept locally.
 
 ## Usage
 
