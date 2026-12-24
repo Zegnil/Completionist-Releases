@@ -1,13 +1,15 @@
 # Completionist
 
-A free Windows game achievement tracker by **Zegnil**.
+Free Windows game achievement tracker by **Zegnil**.
 
-## Downloads and updates
+## Download
 
-This repository is reserved for compiled application releases and update metadata. The first binary-only release is being prepared. No application source code is published here.
+[Download Completionist 0.5.0 (Windows EXE)](https://raw.githubusercontent.com/Zegnil/Completionist-Releases/main/updates/0.5.0.0/Completionist.exe)
+
+Close the previous version before replacing its executable. Existing game data and settings are kept locally. Version 0.5.0 and newer receive compiled updates from this repository.
 
 ## Usage
 
-Completionist is intended to be free to use. It is not an open-source project. No open-source license is granted for the application. Steam, game artwork, trademarks and third-party material belong to their respective owners.
+Completionist is free to use and is not an open-source project. No open-source license is granted for the application. Steam, game artwork, trademarks and third-party material belong to their respective owners.
 
-Built for Windows 10/11.
+Windows 10/11 · .NET Framework 4.x.
