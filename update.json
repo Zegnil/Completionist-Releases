@@ -1,5 +1,5 @@
 {
-    "version":  "0.5.6.0",
-    "sha256":  "5b25bc81698ae22de2ee250c357d744f2b13c6e81682bf84f6da6bd5a87dfb43",
-    "notes":  "English-first defaults, localized objectives with English fallback, color icon setting, progress-strip text fix, selection outline and numbered guides."
+    "version":  "1.0.0.0",
+    "sha256":  "cd5a2c6c6e220100b678e7f7284825d9170cf5ff9b27f2ce75dd492db72b279a",
+    "notes":  "Completionist 1.0: first stable release, Steam achievement tracking, 100% roadmap, rarity, statistics, backups, icon fallback and English-first interface."
 }
