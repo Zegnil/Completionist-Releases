@@ -1,5 +1,5 @@
 {
-  "version": "0.5.3.0",
-  "sha256": "041bdb5edfc46283639a91de6fdb030b830f0be9aab7df15b51299037cd38ff9",
-  "notes": "Player statistics, achievement history, daily goals, favorites, near-completion games and automatic local backups."
+    "version":  "0.5.4.0",
+    "sha256":  "bda2eb8b4c0fb353be1136bc48d827d16ff82052c048a1d331392f5eb95a95d1",
+    "notes":  "100% roadmap, sourced and suggested achievement stages, Steam global rarity with local cache and sorting."
 }
