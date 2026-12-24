@@ -1,5 +1,5 @@
 {
-    "version":  "0.5.4.0",
-    "sha256":  "bda2eb8b4c0fb353be1136bc48d827d16ff82052c048a1d331392f5eb95a95d1",
-    "notes":  "100% roadmap, sourced and suggested achievement stages, Steam global rarity with local cache and sorting."
+    "version":  "0.5.5.0",
+    "sha256":  "e7d0f72cb88596128a73f7b53866203bb6790e2e97b899fd295ad4a444b9e70a",
+    "notes":  "Compact game details, themed filters, progress fix, rarity badges, grouped roadmap with icons, expanded achievement guides."
 }
