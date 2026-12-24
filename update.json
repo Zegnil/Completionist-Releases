@@ -1,5 +1,5 @@
 {
-  "version": "0.5.1.0",
-  "sha256": "3ccbf84516ce6c56e9ec43ff5cbda52369e8384a808b8f7439c667439f7fac75",
-  "notes": "Test of binary-only automatic updates."
+  "version": "0.5.2.0",
+  "sha256": "f56a9e659550669c5fb690c8c4a6c4ebe747fe27335c5be024b1eeac542f057b",
+  "notes": "Dark rounded scrollbars; improved Steam covers; completion sorting; expanded achievement guides."
 }
